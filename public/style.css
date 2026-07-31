@@ -204,3 +204,17 @@ tbody tr:hover {
     border-radius: 4px;
     font-size: 1rem;
 }
+
+/* Responsive UI Improvements */
+@media (max-width: 600px) {
+    .actions-bar {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .search-input {
+        width: 100%;
+    }
+    .btn {
+        width: 100%;
+    }
+}
