@@ -1,13 +1,20 @@
-{
+﻿{
   "name": "student-management-system-sql",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Lightweight full-stack Student Management System built with Node.js, Express 5, SQLite, and vanilla JavaScript.",
+  "main": "server.js",
   "scripts": {
+    "start": "node server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "nodejs",
+    "express",
+    "sqlite",
+    "crud",
+    "student-management"
+  ],
+  "author": "Vansh Bansal",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
