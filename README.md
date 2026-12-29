@@ -1,49 +1,53 @@
 # Student Management System
 
-## Project Overview
-The Student Management System is a simple, lightweight CRUD web application designed to help manage student records and their corresponding departments. It was built to demonstrate foundational full-stack development skills using vanilla JavaScript, Node.js, Express, and SQLite.
+A lightweight full-stack CRUD web application for managing student records and departments, built with **Node.js**, **Express 5**, **SQLite**, and **vanilla JavaScript**.
 
 ## Features
-- **Dashboard**: View the total number of students.
-- **View Students**: List all students along with their respective departments.
-- **Add Student**: Easily add a new student to the system.
-- **Edit Student**: Modify existing student records.
-- **Delete Student**: Remove a student from the database.
-- **Search Student**: Filter the student list by name or email using a fast search bar.
-- **Responsive UI**: A clean, modern interface accessible on both desktop and mobile devices.
+
+- **Dashboard Stats** — View total student counts and department data.
+- **Full CRUD** — List, view, add, edit, and delete student records.
+- **Search & Filter** — Quickly filter students from the responsive UI.
+- **REST API** — Clean Express 5 endpoints backed by SQLite3.
 
 ## Tech Stack
-- **Frontend**: HTML5, CSS3, Vanilla JavaScript
-- **Backend**: Node.js, Express.js
-- **Database**: SQLite
 
-## Installation
-1. Clone this repository:
+- **Frontend:** HTML5, CSS3, Vanilla JavaScript
+- **Backend:** Node.js, Express 5 (`express`, `cors`)
+- **Database:** SQLite (`sqlite3`)
+
+## API Endpoints
+
+| Method | Endpoint | Description |
+| :--- | :--- | :--- |
+| `GET` | `/api/health` | Service health check |
+| `GET` | `/api/students` | List students |
+| `GET` | `/api/students/:id` | Get a single student by ID |
+| `POST` | `/api/students` | Create a new student |
+| `PUT` | `/api/students/:id` | Update an existing student |
+| `DELETE` | `/api/students/:id` | Delete a student |
+| `GET` | `/api/departments` | List departments |
+| `GET` | `/api/stats` | Retrieve summary statistics |
+
+## Installation & Usage
+
+1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/student-management-system-sql.git
-   ```
-2. Navigate into the directory:
-   ```bash
+   git clone https://github.com/Vanshbansal-7/student-management-system-sql.git
    cd student-management-system-sql
    ```
-3. Install the required dependencies:
+2. Install dependencies:
    ```bash
    npm install
    ```
-4. Start the server:
+3. Start the server:
    ```bash
-   node server.js
+   npm start
    ```
-5. Open your browser and visit `http://localhost:3000`.
-
-## Screenshots
-*(Add screenshots of your application here)*
-- Dashboard View
-- Add Student Modal
-- Search Functionality
+   *(or `node server.js`)*
+4. Open `http://localhost:3000` in your browser.
 
 ## Future Improvements
-- Add authentication (login/register for admins).
-- Implement pagination for the student list.
-- Add student profile pictures.
-- Export student data to CSV/Excel.
+
+- Add admin authentication
+- Implement pagination for large student lists
+- Export student records to CSV/Excel
